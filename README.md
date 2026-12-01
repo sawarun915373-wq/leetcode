@@ -101,6 +101,7 @@
 | [0037-sudoku-solver](https://github.com/sawarun915373-wq/leetcode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/sawarun915373-wq/leetcode/tree/master/0041-first-missing-positive) |
+| [0045-jump-game-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/sawarun915373-wq/leetcode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/sawarun915373-wq/leetcode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/sawarun915373-wq/leetcode/tree/master/0055-jump-game) |
@@ -140,6 +141,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sawarun915373-wq/leetcode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sawarun915373-wq/leetcode/tree/master/0055-jump-game) |
 ## Sorting
 |  |
@@ -219,6 +221,7 @@
 | [0005-longest-palindromic-substring](https://github.com/sawarun915373-wq/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/sawarun915373-wq/leetcode/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0022-generate-parentheses) |
+| [0045-jump-game-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sawarun915373-wq/leetcode/tree/master/0055-jump-game) |
 | [0096-unique-binary-search-trees](https://github.com/sawarun915373-wq/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/sawarun915373-wq/leetcode/tree/master/0097-interleaving-string) |
