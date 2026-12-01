@@ -96,6 +96,7 @@
 | [0035-search-insert-position](https://github.com/sawarun915373-wq/leetcode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/sawarun915373-wq/leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/sawarun915373-wq/leetcode/tree/master/0037-sudoku-solver) |
+| [0040-combination-sum-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/sawarun915373-wq/leetcode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/sawarun915373-wq/leetcode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/sawarun915373-wq/leetcode/tree/master/0055-jump-game) |
@@ -169,6 +170,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/sawarun915373-wq/leetcode/tree/master/0037-sudoku-solver) |
+| [0040-combination-sum-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/sawarun915373-wq/leetcode/tree/master/0046-permutations) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
