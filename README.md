@@ -179,6 +179,7 @@
 | [0037-sudoku-solver](https://github.com/sawarun915373-wq/leetcode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/sawarun915373-wq/leetcode/tree/master/0046-permutations) |
+| [0052-n-queens-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0052-n-queens-ii) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/sawarun915373-wq/leetcode/tree/master/0093-restore-ip-addresses) |
@@ -186,6 +187,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/sawarun915373-wq/leetcode/tree/master/0037-sudoku-solver) |
+| [0052-n-queens-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0052-n-queens-ii) |
 ## Dancing Links
 |  |
 | ------- |
