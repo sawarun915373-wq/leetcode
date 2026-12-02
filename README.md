@@ -72,6 +72,7 @@
 | [0058-length-of-last-word](https://github.com/sawarun915373-wq/leetcode/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/sawarun915373-wq/leetcode/tree/master/0067-add-binary) |
+| [0072-edit-distance](https://github.com/sawarun915373-wq/leetcode/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/sawarun915373-wq/leetcode/tree/master/0076-minimum-window-substring) |
 | [0093-restore-ip-addresses](https://github.com/sawarun915373-wq/leetcode/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/sawarun915373-wq/leetcode/tree/master/0097-interleaving-string) |
@@ -228,6 +229,7 @@
 | [0032-longest-valid-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sawarun915373-wq/leetcode/tree/master/0055-jump-game) |
+| [0072-edit-distance](https://github.com/sawarun915373-wq/leetcode/tree/master/0072-edit-distance) |
 | [0096-unique-binary-search-trees](https://github.com/sawarun915373-wq/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/sawarun915373-wq/leetcode/tree/master/0097-interleaving-string) |
 | [0152-maximum-product-subarray](https://github.com/sawarun915373-wq/leetcode/tree/master/0152-maximum-product-subarray) |
