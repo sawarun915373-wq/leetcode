@@ -356,6 +356,7 @@
 ## Database
 |  |
 | ------- |
+| [0185-department-top-three-salaries](https://github.com/sawarun915373-wq/leetcode/tree/master/0185-department-top-three-salaries) |
 | [0196-delete-duplicate-emails](https://github.com/sawarun915373-wq/leetcode/tree/master/0196-delete-duplicate-emails) |
 ## Memoization
 |  |
