@@ -31,6 +31,7 @@
 | [0241-different-ways-to-add-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0263-ugly-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0263-ugly-number) |
 | [0273-integer-to-english-words](https://github.com/sawarun915373-wq/leetcode/tree/master/0273-integer-to-english-words) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/sawarun915373-wq/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Recursion
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 | [0257-binary-tree-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/sawarun915373-wq/leetcode/tree/master/0273-integer-to-english-words) |
 | [0344-reverse-string](https://github.com/sawarun915373-wq/leetcode/tree/master/0344-reverse-string) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/sawarun915373-wq/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Sliding Window
 |  |
 | ------- |
@@ -273,6 +275,7 @@
 | [0067-add-binary](https://github.com/sawarun915373-wq/leetcode/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/sawarun915373-wq/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Tree
 |  |
 | ------- |
