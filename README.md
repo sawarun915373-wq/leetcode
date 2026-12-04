@@ -80,6 +80,7 @@
 | [0097-interleaving-string](https://github.com/sawarun915373-wq/leetcode/tree/master/0097-interleaving-string) |
 | [0151-reverse-words-in-a-string](https://github.com/sawarun915373-wq/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [0257-binary-tree-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/sawarun915373-wq/leetcode/tree/master/0273-integer-to-english-words) |
 ## Sliding Window
 |  |
@@ -189,6 +190,7 @@
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/sawarun915373-wq/leetcode/tree/master/0093-restore-ip-addresses) |
+| [0257-binary-tree-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0257-binary-tree-paths) |
 ## Algorithm X
 |  |
 | ------- |
@@ -287,6 +289,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sawarun915373-wq/leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/sawarun915373-wq/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0173-binary-search-tree-iterator](https://github.com/sawarun915373-wq/leetcode/tree/master/0173-binary-search-tree-iterator) |
+| [0257-binary-tree-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -300,6 +303,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sawarun915373-wq/leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/sawarun915373-wq/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0133-clone-graph](https://github.com/sawarun915373-wq/leetcode/tree/master/0133-clone-graph) |
+| [0257-binary-tree-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
@@ -318,6 +322,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sawarun915373-wq/leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/sawarun915373-wq/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0173-binary-search-tree-iterator](https://github.com/sawarun915373-wq/leetcode/tree/master/0173-binary-search-tree-iterator) |
+| [0257-binary-tree-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0257-binary-tree-paths) |
 ## Breadth-First Search
 |  |
 | ------- |
