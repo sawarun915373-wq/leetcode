@@ -61,6 +61,7 @@
 | [0133-clone-graph](https://github.com/sawarun915373-wq/leetcode/tree/master/0133-clone-graph) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/sawarun915373-wq/leetcode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/sawarun915373-wq/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0433-minimum-genetic-mutation](https://github.com/sawarun915373-wq/leetcode/tree/master/0433-minimum-genetic-mutation) |
 ## String
 |  |
 | ------- |
@@ -92,6 +93,7 @@
 | [0415-add-strings](https://github.com/sawarun915373-wq/leetcode/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/sawarun915373-wq/leetcode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/sawarun915373-wq/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0433-minimum-genetic-mutation](https://github.com/sawarun915373-wq/leetcode/tree/master/0433-minimum-genetic-mutation) |
 ## Sliding Window
 |  |
 | ------- |
@@ -344,6 +346,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/sawarun915373-wq/leetcode/tree/master/0112-path-sum) |
 | [0133-clone-graph](https://github.com/sawarun915373-wq/leetcode/tree/master/0133-clone-graph) |
+| [0433-minimum-genetic-mutation](https://github.com/sawarun915373-wq/leetcode/tree/master/0433-minimum-genetic-mutation) |
 ## Simulation
 |  |
 | ------- |
@@ -412,4 +415,8 @@
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/sawarun915373-wq/leetcode/tree/master/0133-clone-graph) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0433-minimum-genetic-mutation](https://github.com/sawarun915373-wq/leetcode/tree/master/0433-minimum-genetic-mutation) |
 <!---LeetCode Topics End-->
