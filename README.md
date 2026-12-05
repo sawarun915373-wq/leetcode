@@ -64,6 +64,7 @@
 | [0133-clone-graph](https://github.com/sawarun915373-wq/leetcode/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/sawarun915373-wq/leetcode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/sawarun915373-wq/leetcode/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/sawarun915373-wq/leetcode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/sawarun915373-wq/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0433-minimum-genetic-mutation](https://github.com/sawarun915373-wq/leetcode/tree/master/0433-minimum-genetic-mutation) |
@@ -144,6 +145,7 @@
 | [0139-word-break](https://github.com/sawarun915373-wq/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sawarun915373-wq/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
 | [0220-contains-duplicate-iii](https://github.com/sawarun915373-wq/leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 ## Two Pointers
@@ -185,6 +187,7 @@
 | [0088-merge-sorted-array](https://github.com/sawarun915373-wq/leetcode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/sawarun915373-wq/leetcode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/sawarun915373-wq/leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
 | [0220-contains-duplicate-iii](https://github.com/sawarun915373-wq/leetcode/tree/master/0220-contains-duplicate-iii) |
 ## Binary Search
 |  |
@@ -425,6 +428,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sawarun915373-wq/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/sawarun915373-wq/leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/sawarun915373-wq/leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
 ## Iterator
 |  |
 | ------- |
@@ -453,4 +457,12 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/sawarun915373-wq/leetcode/tree/master/0148-sort-list) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
