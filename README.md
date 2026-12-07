@@ -33,6 +33,7 @@
 | [0168-excel-sheet-column-title](https://github.com/sawarun915373-wq/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0263-ugly-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/sawarun915373-wq/leetcode/tree/master/0273-integer-to-english-words) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sawarun915373-wq/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/sawarun915373-wq/leetcode/tree/master/0415-add-strings) |
@@ -65,6 +66,7 @@
 | [0139-word-break](https://github.com/sawarun915373-wq/leetcode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/sawarun915373-wq/leetcode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/sawarun915373-wq/leetcode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/sawarun915373-wq/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0433-minimum-genetic-mutation](https://github.com/sawarun915373-wq/leetcode/tree/master/0433-minimum-genetic-mutation) |
@@ -149,6 +151,7 @@
 | [0220-contains-duplicate-iii](https://github.com/sawarun915373-wq/leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0238-product-of-array-except-self](https://github.com/sawarun915373-wq/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 ## Two Pointers
 |  |
@@ -191,6 +194,7 @@
 | [0148-sort-list](https://github.com/sawarun915373-wq/leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
 | [0220-contains-duplicate-iii](https://github.com/sawarun915373-wq/leetcode/tree/master/0220-contains-duplicate-iii) |
+| [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -200,6 +204,7 @@
 | [0069-sqrtx](https://github.com/sawarun915373-wq/leetcode/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 ## Matrix
 |  |
@@ -306,6 +311,7 @@
 | [0067-add-binary](https://github.com/sawarun915373-wq/leetcode/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
+| [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sawarun915373-wq/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Tree
 |  |
