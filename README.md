@@ -131,6 +131,7 @@
 | [0041-first-missing-positive](https://github.com/sawarun915373-wq/leetcode/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/sawarun915373-wq/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/sawarun915373-wq/leetcode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/sawarun915373-wq/leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/sawarun915373-wq/leetcode/tree/master/0056-merge-intervals) |
@@ -187,6 +188,7 @@
 | [0015-3sum](https://github.com/sawarun915373-wq/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/sawarun915373-wq/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/sawarun915373-wq/leetcode/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/sawarun915373-wq/leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/sawarun915373-wq/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/sawarun915373-wq/leetcode/tree/master/0075-sort-colors) |
@@ -224,6 +226,7 @@
 | [0037-sudoku-solver](https://github.com/sawarun915373-wq/leetcode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/sawarun915373-wq/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0047-permutations-ii) |
 | [0052-n-queens-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0052-n-queens-ii) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
