@@ -39,6 +39,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sawarun915373-wq/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/sawarun915373-wq/leetcode/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/sawarun915373-wq/leetcode/tree/master/0423-reconstruct-original-digits-from-english) |
+| [0486-predict-the-winner](https://github.com/sawarun915373-wq/leetcode/tree/master/0486-predict-the-winner) |
 ## Recursion
 |  |
 | ------- |
@@ -49,6 +50,7 @@
 | [0060-permutation-sequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0060-permutation-sequence) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0273-integer-to-english-words](https://github.com/sawarun915373-wq/leetcode/tree/master/0273-integer-to-english-words) |
+| [0486-predict-the-winner](https://github.com/sawarun915373-wq/leetcode/tree/master/0486-predict-the-winner) |
 ## Hash Table
 |  |
 | ------- |
@@ -164,6 +166,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/sawarun915373-wq/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sawarun915373-wq/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0486-predict-the-winner](https://github.com/sawarun915373-wq/leetcode/tree/master/0486-predict-the-winner) |
 ## Two Pointers
 |  |
 | ------- |
@@ -302,6 +305,7 @@
 | [0139-word-break](https://github.com/sawarun915373-wq/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sawarun915373-wq/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [0486-predict-the-winner](https://github.com/sawarun915373-wq/leetcode/tree/master/0486-predict-the-winner) |
 ## Manacher
 |  |
 | ------- |
@@ -496,4 +500,16 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/sawarun915373-wq/leetcode/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/sawarun915373-wq/leetcode/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/sawarun915373-wq/leetcode/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
