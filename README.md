@@ -26,6 +26,7 @@
 | [0029-divide-two-integers](https://github.com/sawarun915373-wq/leetcode/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/sawarun915373-wq/leetcode/tree/master/0043-multiply-strings) |
 | [0060-permutation-sequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/sawarun915373-wq/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/sawarun915373-wq/leetcode/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
@@ -300,6 +301,7 @@
 | [0032-longest-valid-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sawarun915373-wq/leetcode/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/sawarun915373-wq/leetcode/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/sawarun915373-wq/leetcode/tree/master/0085-maximal-rectangle) |
 | [0096-unique-binary-search-trees](https://github.com/sawarun915373-wq/leetcode/tree/master/0096-unique-binary-search-trees) |
@@ -515,4 +517,8 @@
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/sawarun915373-wq/leetcode/tree/master/0486-predict-the-winner) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
