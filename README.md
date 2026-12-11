@@ -151,6 +151,7 @@
 | [0056-merge-intervals](https://github.com/sawarun915373-wq/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/sawarun915373-wq/leetcode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/sawarun915373-wq/leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/sawarun915373-wq/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/sawarun915373-wq/leetcode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sawarun915373-wq/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -240,6 +241,7 @@
 | [0037-sudoku-solver](https://github.com/sawarun915373-wq/leetcode/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/sawarun915373-wq/leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/sawarun915373-wq/leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/sawarun915373-wq/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/sawarun915373-wq/leetcode/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -310,6 +312,7 @@
 | [0053-maximum-subarray](https://github.com/sawarun915373-wq/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/sawarun915373-wq/leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/sawarun915373-wq/leetcode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/sawarun915373-wq/leetcode/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/sawarun915373-wq/leetcode/tree/master/0085-maximal-rectangle) |
 | [0096-unique-binary-search-trees](https://github.com/sawarun915373-wq/leetcode/tree/master/0096-unique-binary-search-trees) |
