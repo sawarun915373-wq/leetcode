@@ -157,6 +157,7 @@
 | [0066-plus-one](https://github.com/sawarun915373-wq/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/sawarun915373-wq/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/sawarun915373-wq/leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/sawarun915373-wq/leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sawarun915373-wq/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sawarun915373-wq/leetcode/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/sawarun915373-wq/leetcode/tree/master/0088-merge-sorted-array) |
@@ -259,6 +260,7 @@
 | [0047-permutations-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0047-permutations-ii) |
 | [0052-n-queens-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/sawarun915373-wq/leetcode/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/sawarun915373-wq/leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/sawarun915373-wq/leetcode/tree/master/0093-restore-ip-addresses) |
@@ -351,6 +353,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/sawarun915373-wq/leetcode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/sawarun915373-wq/leetcode/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/sawarun915373-wq/leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
 | [0260-single-number-iii](https://github.com/sawarun915373-wq/leetcode/tree/master/0260-single-number-iii) |
