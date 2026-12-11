@@ -27,6 +27,7 @@
 | [0043-multiply-strings](https://github.com/sawarun915373-wq/leetcode/tree/master/0043-multiply-strings) |
 | [0060-permutation-sequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/sawarun915373-wq/leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/sawarun915373-wq/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/sawarun915373-wq/leetcode/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
@@ -152,6 +153,7 @@
 | [0057-insert-interval](https://github.com/sawarun915373-wq/leetcode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/sawarun915373-wq/leetcode/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/sawarun915373-wq/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/sawarun915373-wq/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/sawarun915373-wq/leetcode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sawarun915373-wq/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
