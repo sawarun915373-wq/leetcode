@@ -30,6 +30,7 @@
 | [0066-plus-one](https://github.com/sawarun915373-wq/leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/sawarun915373-wq/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/sawarun915373-wq/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/sawarun915373-wq/leetcode/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/sawarun915373-wq/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sawarun915373-wq/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -315,6 +316,7 @@
 | [0055-jump-game](https://github.com/sawarun915373-wq/leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/sawarun915373-wq/leetcode/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/sawarun915373-wq/leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/sawarun915373-wq/leetcode/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/sawarun915373-wq/leetcode/tree/master/0085-maximal-rectangle) |
 | [0096-unique-binary-search-trees](https://github.com/sawarun915373-wq/leetcode/tree/master/0096-unique-binary-search-trees) |
@@ -456,6 +458,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sawarun915373-wq/leetcode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/sawarun915373-wq/leetcode/tree/master/0139-word-break) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 ## Bracket Sequences
