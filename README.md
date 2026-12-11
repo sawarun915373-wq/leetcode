@@ -71,6 +71,7 @@
 | [0076-minimum-window-substring](https://github.com/sawarun915373-wq/leetcode/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sawarun915373-wq/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sawarun915373-wq/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/sawarun915373-wq/leetcode/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/sawarun915373-wq/leetcode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/sawarun915373-wq/leetcode/tree/master/0141-linked-list-cycle) |
@@ -166,6 +167,7 @@
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sawarun915373-wq/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sawarun915373-wq/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/sawarun915373-wq/leetcode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sawarun915373-wq/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/sawarun915373-wq/leetcode/tree/master/0152-maximum-product-subarray) |
@@ -551,4 +553,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/sawarun915373-wq/leetcode/tree/master/0062-unique-paths) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
