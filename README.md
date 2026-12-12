@@ -182,6 +182,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/sawarun915373-wq/leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
+| [0304-range-sum-query-2d-immutable](https://github.com/sawarun915373-wq/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/sawarun915373-wq/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sawarun915373-wq/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -259,6 +260,7 @@
 | [0073-set-matrix-zeroes](https://github.com/sawarun915373-wq/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/sawarun915373-wq/leetcode/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0304-range-sum-query-2d-immutable](https://github.com/sawarun915373-wq/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 ## Backtracking
 |  |
@@ -312,6 +314,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sawarun915373-wq/leetcode/tree/master/0238-product-of-array-except-self) |
+| [0304-range-sum-query-2d-immutable](https://github.com/sawarun915373-wq/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 ## Ordered Set
 |  |
@@ -497,6 +500,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/sawarun915373-wq/leetcode/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/sawarun915373-wq/leetcode/tree/master/0173-binary-search-tree-iterator) |
+| [0304-range-sum-query-2d-immutable](https://github.com/sawarun915373-wq/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 ## Divide and Conquer
 |  |
 | ------- |
