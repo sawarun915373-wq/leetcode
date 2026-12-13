@@ -182,6 +182,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/sawarun915373-wq/leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/sawarun915373-wq/leetcode/tree/master/0274-h-index) |
 | [0304-range-sum-query-2d-immutable](https://github.com/sawarun915373-wq/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/sawarun915373-wq/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
@@ -236,6 +237,7 @@
 | [0169-majority-element](https://github.com/sawarun915373-wq/leetcode/tree/master/0169-majority-element) |
 | [0220-contains-duplicate-iii](https://github.com/sawarun915373-wq/leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/sawarun915373-wq/leetcode/tree/master/0274-h-index) |
 | [0349-intersection-of-two-arrays](https://github.com/sawarun915373-wq/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
@@ -579,4 +581,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/sawarun915373-wq/leetcode/tree/master/0239-sliding-window-maximum) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/sawarun915373-wq/leetcode/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
