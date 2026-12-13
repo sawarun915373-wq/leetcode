@@ -185,6 +185,7 @@
 | [0274-h-index](https://github.com/sawarun915373-wq/leetcode/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/sawarun915373-wq/leetcode/tree/master/0283-move-zeroes) |
+| [0300-longest-increasing-subsequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0304-range-sum-query-2d-immutable](https://github.com/sawarun915373-wq/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/sawarun915373-wq/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
@@ -253,6 +254,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0275-h-index-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/sawarun915373-wq/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 ## Matrix
@@ -349,6 +351,7 @@
 | [0139-word-break](https://github.com/sawarun915373-wq/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sawarun915373-wq/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sawarun915373-wq/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [0300-longest-increasing-subsequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0486-predict-the-winner](https://github.com/sawarun915373-wq/leetcode/tree/master/0486-predict-the-winner) |
 ## Manacher
 |  |
@@ -589,4 +592,8 @@
 |  |
 | ------- |
 | [0274-h-index](https://github.com/sawarun915373-wq/leetcode/tree/master/0274-h-index) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
