@@ -184,6 +184,7 @@
 | [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/sawarun915373-wq/leetcode/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0275-h-index-ii) |
+| [0283-move-zeroes](https://github.com/sawarun915373-wq/leetcode/tree/master/0283-move-zeroes) |
 | [0304-range-sum-query-2d-immutable](https://github.com/sawarun915373-wq/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/sawarun915373-wq/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/sawarun915373-wq/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
@@ -213,6 +214,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/sawarun915373-wq/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/sawarun915373-wq/leetcode/tree/master/0165-compare-version-numbers) |
 | [0189-rotate-array](https://github.com/sawarun915373-wq/leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/sawarun915373-wq/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/sawarun915373-wq/leetcode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/sawarun915373-wq/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Greedy
