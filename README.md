@@ -170,6 +170,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sawarun915373-wq/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sawarun915373-wq/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/sawarun915373-wq/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/sawarun915373-wq/leetcode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sawarun915373-wq/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/sawarun915373-wq/leetcode/tree/master/0152-maximum-product-subarray) |
@@ -381,6 +382,7 @@
 | [0078-subsets](https://github.com/sawarun915373-wq/leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/sawarun915373-wq/leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sawarun915373-wq/leetcode/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0136-single-number) |
 | [0260-single-number-iii](https://github.com/sawarun915373-wq/leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/sawarun915373-wq/leetcode/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sawarun915373-wq/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
